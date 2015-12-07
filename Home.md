@@ -1,4 +1,4 @@
-Welcome to the WebRTCO wiki!
+### What is WebRTCO?
 
 WebRTCO is an open solution for building interactive web applications and services based on WebRTC and HTML5. It consists of two components: a framework written in JavaScript and a server component written in Erlang.
 
