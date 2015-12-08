@@ -95,6 +95,18 @@ Example:
     }
     var options.call_back = mycallback;
 
+Error codes:
+
+        ENTERED_ROOM: 100,        // New room created, got the room URL
+        NEW_PEER_CONNECTION: 101, // Created new peer connection
+        UNKNOWN: 10001,           // Unknown error
+        PEER_CONNECTION: 1002,    // Can't create peer connection
+        MEDIA: 1003,              // Can't access user media
+        SIGNALING: 1004,          // Can't reach signaling server
+        ROOM_IS_FULL: 1005,       // Room is full
+        REMOTE_ID: 1006,          // Remote Video ID is not defined
+        DATA_CHANNEL: 1007        // Can't create data channel
+
 **no_data_channel** - by default, data channel will be started for every peer connection. If this options is set, don't create data channel - can be useful for some problematic clients
 
 Example: `options.no_data_channel = true;`
@@ -102,4 +114,3 @@ Example: `options.no_data_channel = true;`
 **hq_audio** - if set, enable high-quality audio (stereo, 44100, 256kb/s)
 
 Example: `options.hq_audio = true;`
-
