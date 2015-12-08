@@ -105,7 +105,9 @@ Error codes:
         SIGNALING: 1004,          // Can't reach signaling server
         ROOM_IS_FULL: 1005,       // Room is full
         REMOTE_ID: 1006,          // Remote Video ID is not defined
-        DATA_CHANNEL: 1007        // Can't create data channel
+        DATA_CHANNEL: 1007,       // Can't create data channel
+        PUBLIC_MESSAGE: 1008      // public message received from peer
+
 
 **no_data_channel** - by default, data channel will be started for every peer connection. If this options is set, don't create data channel - can be useful for some problematic clients
 
